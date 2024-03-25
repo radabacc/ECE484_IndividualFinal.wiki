@@ -22,7 +22,7 @@ The project utilizes the following components:
 - Ultrasonic sensor (used with node02)
 - Button (used with node01 for sending points, and with node00 for resetting score)
 
-### Pinout:
+## Pinout:
 
 - **nRF24L01 Module**:
   - VCC: Connect to 3.3V
@@ -34,6 +34,7 @@ The project utilizes the following components:
   - SCK (Serial Clock): Connect to pin 13 (SCK) on Arduino
 
 ## Circuit Diagrams
+
     node00:
     [node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node00.jpg)
 
