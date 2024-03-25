@@ -35,13 +35,6 @@ The project utilizes the following components:
 
 ## Circuit Diagrams
 
-    node00:
-    [node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node00.jpg)
-
-    node01:
-
-    node02
-
 
 ## Functionality
 
