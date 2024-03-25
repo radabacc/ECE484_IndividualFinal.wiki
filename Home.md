@@ -31,9 +31,17 @@ The project utilizes the following components:
   - GND: Connect to GND
   - CE (Chip Enable): Connect to pin 7 (CE) on Arduino
   - CSN (Chip Select Not): Connect to pin 8 (CSN) on Arduino
-  - MOSI (Master Out Slave In): Connect to pin 11 (MOSI) on Arduino
-  - MISO (Master In Slave Out): Connect to pin 12 (MISO) on Arduino
+  - MOSI : Connect to pin 11 (MOSI) on Arduino
+  - MISO : Connect to pin 12 (MISO) on Arduino
   - SCK (Serial Clock): Connect to pin 13 (SCK) on Arduino
+
+## Circuit Diagrams
+    node00:
+
+    node01:
+
+    node02
+
 
 ## Functionality
 
@@ -75,25 +83,4 @@ Future enhancements to the project could include:
 - Implementing additional features such as player identification or customizable game modes.
 - Enhancing user interface elements for better user experience and interaction.
 
-## Contributors
-
-- [Your Name/Organization](https://yourwebsite.com) - Project Lead
-
-## License
-
-This project is licensed under the [MIT License](LICENSE), granting open-source usage, modification, and distribution under the specified terms.
-
----
-
-### Add Pictures/Videos
-
-You can enhance this wiki by adding pictures or videos at appropriate sections to provide visual aids for better understanding. Below are suggested spots for adding multimedia content:
-
-1. **Component Setup:** Include pictures of the assembled hardware setup with Arduino boards, nRF24L01 modules, sensors, and buttons.
-  
-2. **Demo:** Embed a video showcasing the project in action, demonstrating communication between Arduino nodes, input methods, score updates, and score reset functionality.
-
-3. **Future Improvements:** If you have mockups or visualizations of planned enhancements, add them here to provide a clear vision of the project's future direction.
-
-Feel free to edit this wiki and add multimedia content as needed to enrich the documentation.
 
