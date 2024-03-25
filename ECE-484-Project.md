@@ -34,6 +34,9 @@ The project utilizes the following components:
   - SCK (Serial Clock): Connect to pin 13 (SCK) on Arduino
 
 ## Circuit Diagrams
+
+node00: 
+
 ![node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node00.jpg "node00")
 
 ## Functionality
