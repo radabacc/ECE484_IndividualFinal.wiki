@@ -7,12 +7,9 @@ This wiki provides detailed documentation for the Arduino Game Display project, 
 ## Table of Contents
 
 1. [Components Used](#components-used)
-2. [Functionality](#functionality)
-3. [Communication Protocol](#communication-protocol)
-4. [Usage](#usage)
-5. [Future Improvements](#future-improvements)
-6. [Contributors](#contributors)
-7. [License](#license)
+2. [Pinout](#pinout)
+3. [Circuit Diagrams](#circuit-diagrams)
+4. [Communication Protocol](#communication-protocol)
 
 ## Components Used
 
@@ -62,25 +59,4 @@ The main functionalities of the project include:
 ## Communication Protocol
 
 The communication between Arduino nodes is achieved using the nRF24L01 wireless modules. These modules facilitate reliable and efficient data transfer between the nodes, enabling seamless coordination and synchronization of game states, point values, and other relevant data.
-
-## Usage
-
-To utilize the system:
-
-1. Connect the Arduino boards (node00, node01, node02) and nRF24L01 modules as per the wiring diagram provided with the code.
-
-2. Upload the respective Arduino sketches to each node, ensuring proper configuration and initialization of the nRF24L01 modules.
-
-3. Power on the system and monitor the LCD_I2C display connected to node00 for game status and point values.
-
-4. Interact with the sensors or input devices configured in the system to affect game states, point values, and other functionalities as desired.
-
-## Future Improvements
-
-Future enhancements to the project could include:
-
-- Fine-tuning sensor integration for improved accuracy and reliability.
-- Implementing additional features such as player identification or customizable game modes.
-- Enhancing user interface elements for better user experience and interaction.
-
 
