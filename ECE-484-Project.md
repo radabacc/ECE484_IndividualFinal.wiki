@@ -8,7 +8,7 @@ This wiki provides detailed documentation for the Arduino Game Display project, 
 
 1. [Components Used](#components-used)
 2. [Pinout](#pinout)
-3. [Circuit Diagrams](#circuit-diagrams)
+3. [Circuit Images](#circuit-images)
 4. [Communication Protocol](#communication-protocol)
 5. [Resources Used](#resources-used)
 
@@ -33,7 +33,7 @@ The project utilizes the following components:
   - MISO : Connect to pin 12 (MISO) on Arduino
   - SCK (Serial Clock): Connect to pin 13 (SCK) on Arduino
 
-## Circuit Diagrams
+## Circuit Images
 
 node00: 
 
@@ -42,6 +42,10 @@ node00:
 node01: 
 
 ![node01](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node01.jpg "node01")
+
+node02: 
+
+![node02](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node02.jpg "node02")
 
 
 ## Functionality
