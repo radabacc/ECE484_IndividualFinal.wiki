@@ -66,7 +66,7 @@ The main functionalities of the project include:
 
 ## Communication Protocol
 
-The communication between Arduino nodes is achieved using the nRF24L01 wireless modules. These modules facilitate reliable and efficient data transfer between the nodes, enabling seamless coordination and synchronization of game states, point values, and other relevant data.
+The communication between Arduino nodes is achieved using the nRF24L01 wireless modules. These modules facilitate reliable and efficient data transfer using SPI between the nodes, enabling seamless coordination and synchronization of point values. 
 
 ## Resources Used
    1. [Datasheet]()
