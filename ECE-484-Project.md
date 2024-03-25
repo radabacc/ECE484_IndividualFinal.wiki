@@ -39,6 +39,11 @@ node00:
 
 ![node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node00.jpg "node00")
 
+node01: 
+
+![node01](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node01.jpg "node01")
+
+
 ## Functionality
 
 The main functionalities of the project include:
