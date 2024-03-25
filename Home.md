@@ -69,6 +69,6 @@ The main functionalities of the project include:
 The communication between Arduino nodes is achieved using the nRF24L01 wireless modules. These modules facilitate reliable and efficient data transfer using SPI between the nodes, enabling seamless coordination and synchronization of point values. 
 
 ## Resources Used
-   1. [Datasheet]()
+   1. [Datasheet](https://www.sparkfun.com/datasheets/Components/SMD/nRF24L01Pluss_Preliminary_Product_Specification_v1_0.pdf)
    2. [Helpful website](https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/#google_vignette)
 
