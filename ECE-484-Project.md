@@ -58,5 +58,5 @@ The communication between Arduino nodes is achieved using the nRF24L01 wireless 
 
 ## Resources Used
    1. [Datasheet]()
-   2. [Helpful website]()
+   2. [Helpful website](https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/#google_vignette)
 
