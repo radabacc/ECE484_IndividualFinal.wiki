@@ -10,6 +10,7 @@ This wiki provides detailed documentation for the Arduino Game Display project, 
 2. [Pinout](#pinout)
 3. [Circuit Diagrams](#circuit-diagrams)
 4. [Communication Protocol](#communication-protocol)
+5. [Resources Used](#resources-used)
 
 ## Components Used
 
@@ -59,4 +60,8 @@ The main functionalities of the project include:
 ## Communication Protocol
 
 The communication between Arduino nodes is achieved using the nRF24L01 wireless modules. These modules facilitate reliable and efficient data transfer between the nodes, enabling seamless coordination and synchronization of game states, point values, and other relevant data.
+
+## Resources Used
+   1. [Datasheet]()
+   2. [Helpful website]()
 
