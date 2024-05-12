@@ -41,24 +41,17 @@ This node is used as the receiver in this project. It has a nRF24L01 module conn
 ![node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/node00.jpg "node00")
 
 node01: 
+This node is used as the transmitter in this project. It has a nRF24L01 module connected to it which is powered by the 3.3v connection pin on the Arduino and put into the black breadboard for the nRF chip to use. It has wires leading to the inside piezo sensors which are attached below the playfield and connected into Digital pins 4,5,6. It also sends a 5v wire and a GND wire for them all to connect to in rails on a breadboard on the bottom of the playfield.
 
 ![node01](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/node01.jpg "node01")
 
 ## Functionality
 
-The main functionalities of the project include:
+1. **Sensor Integration:** The system incorporates piezo vibration sensors to determine point values. 
 
-1. **Communication Protocol:** Utilizing nRF24L01 modules, the system establishes communication between three Arduino nodes (node00, node01, node02).
+2. **LCD Display:** The Arduino node00 acts as the receiver and is connected to an LCD_I2C display. This display showcases point values and signals when the game is over or ongoing.
 
-2. **Sensor Integration:** The system incorporates various sensors to determine point values and game states. Node02 utilizes an ultrasonic sensor to send points, while node01 uses a button to send points.
-
-3. **Game State Determination:** Through sensor inputs, the Arduino nodes collectively determine the game state, including whether the game is ongoing or has ended.
-
-4. **LCD Display:** The Arduino node00 acts as the receiver and is connected to an LCD_I2C display. This display showcases point values and signals when the game is over or ongoing.
-
-5. **Point Input:** Nodes 01 and 02 send points to the receiver node00 using different input methods - node01 uses a button press, while node02 utilizes an ultrasonic sensor.
-
-6. **Score Reset:** Node00 features a button for resetting the score to 0.
+3. **Score Reset:** Node00 features a button for resetting the score to 0.
 
 ## Communication Protocol
 
