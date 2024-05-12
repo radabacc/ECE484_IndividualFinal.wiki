@@ -36,6 +36,7 @@ The project utilizes the following components:
 ## Circuit Images
 
 node00: 
+This node is used as the receiver in this project. It has a nRF24L01 module connected to it which is powered by the 3.3v connection pin on the Arduino and 
 
 ![node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/node00.jpg "node00")
 
