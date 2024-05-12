@@ -36,7 +36,7 @@ The project utilizes the following components:
 ## Circuit Images
 
 node00: 
-This node is used as the receiver in this project. It has a nRF24L01 module connected to it which is powered by the 3.3v connection pin on the Arduino and 
+This node is used as the receiver in this project. It has a nRF24L01 module connected to it which is powered by the 3.3v connection pin on the Arduino and put into the red breadboard for the nRF chip to use. The LCD seen at the top is connected to the breadboard which has a 5v Rail and a GND rail for the button and the LCD. The LCD is connected from A4 - SDA , and A5 - SCL.  The button is connected to digital pin 5. 
 
 ![node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/node00.jpg "node00")
 
