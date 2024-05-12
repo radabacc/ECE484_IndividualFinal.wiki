@@ -2,7 +2,7 @@
 
 ## Overview
 
-This wiki provides detailed documentation for the Arduino Game Display project, which utilizes nRF24L01 communication modules to facilitate communication between multiple Arduino nodes. The project aims to create a game display system incorporating various sensors and an LCD_I2C display for showcasing game states and point values.
+This wiki provides detailed documentation for the Arduino Game Display project, which utilizes nRF24L01 communication modules to facilitate communication between two Arduino nodes. The project creates a game display system incorporating piezo vibration sensors sensors and an LCD_I2C display for showcasing game states and point values.
 
 ## Table of Contents
 
@@ -16,11 +16,11 @@ This wiki provides detailed documentation for the Arduino Game Display project, 
 
 The project utilizes the following components:
 
-- Arduino boards (node00, node01, node02)
+- Arduino boards (node00, node01)
 - nRF24L01 wireless modules
 - LCD_I2C display
-- Ultrasonic sensor (used with node02)
-- Button (used with node01 for sending points, and with node00 for resetting score)
+- Vibration Piezo sensors(Used for detecting if ball fell through a hole)
+- Button (used with node00 for resetting score)
 
 ## Pinout:
 
@@ -37,16 +37,11 @@ The project utilizes the following components:
 
 node00: 
 
-![node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node00.jpg "node00")
+![node00](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/node00.jpg "node00")
 
 node01: 
 
-![node01](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node01.jpg "node01")
-
-node02: 
-
-![node02](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/Nodes/node02.jpg "node02")
-
+![node01](https://github.com/radabacc/ECE484_IndividualFinal/blob/main/node01.jpg "node01")
 
 ## Functionality
 
